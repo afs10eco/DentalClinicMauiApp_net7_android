@@ -1,0 +1,15 @@
+# Build folders
+bin/
+obj/
+
+# Android
+*.apk
+*.aab
+
+# Visual Studio
+.vs/
+*.user
+
+# mac / windows junk
+.DS_Store
+Thumbs.db

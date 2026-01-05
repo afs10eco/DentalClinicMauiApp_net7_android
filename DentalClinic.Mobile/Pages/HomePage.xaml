@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DentalClinic.Mobile.Pages.HomePage"
+             Title="Dental Clinic">
+  <ScrollView>
+    <VerticalStackLayout Padding="24" Spacing="12">
+      <Label x:Name="WelcomeLabel" FontSize="20" FontAttributes="Bold" />
+      <Label Text="Alege o secțiune pentru CRUD." />
+
+      <Button Text="Users" Clicked="OnUsers" />
+      <Button Text="Doctors" Clicked="OnDoctors" />
+      <Button Text="Patients" Clicked="OnPatients" />
+      <Button Text="Appointments" Clicked="OnAppointments" />
+      <Button Text="Reviews" Clicked="OnReviews" />
+
+      <Button Text="Logout" BackgroundColor="#DD4444" TextColor="White" Clicked="OnLogout" />
+      <Label Text="Notificările se trimit cu 1 zi înainte de programare (Android)." FontSize="12" Opacity="0.6"/>
+    </VerticalStackLayout>
+  </ScrollView>
+</ContentPage>

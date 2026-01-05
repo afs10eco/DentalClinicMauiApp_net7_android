@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DentalClinic.Mobile.Pages.ReviewsPage"
+             Title="Reviews">
+  <Grid RowDefinitions="Auto,*" Padding="12" RowSpacing="12">
+    <ScrollView Grid.Row="0">
+      <VerticalStackLayout Spacing="8">
+        <Picker x:Name="AppointmentPicker" Title="Appointment (Completed)" />
+        <Entry x:Name="Rating" Placeholder="Rating 1..5" Keyboard="Numeric" />
+        <Editor x:Name="Notes" Placeholder="Notes" AutoSize="TextChanges" />
+        <HorizontalStackLayout Spacing="8">
+          <Button Text="Save" Clicked="OnSave"/>
+          <Button Text="Clear" Clicked="OnClear"/>
+          <Button Text="Delete" Clicked="OnDelete"/>
+        </HorizontalStackLayout>
+        <Label x:Name="Msg" TextColor="Red" IsVisible="False"/>
+      </VerticalStackLayout>
+    </ScrollView>
+
+    <CollectionView Grid.Row="1" x:Name="List" SelectionMode="Single" SelectionChanged="OnSelected">
+      <CollectionView.ItemTemplate>
+        <DataTemplate>
+          <Frame Margin="0,4" Padding="10">
+            <Label Text="{Binding Display}" LineBreakMode="WordWrap"/>
+          </Frame>
+        </DataTemplate>
+      </CollectionView.ItemTemplate>
+    </CollectionView>
+  </Grid>
+</ContentPage>
